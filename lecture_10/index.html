@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canva Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="left">
+            <a href="#">File</a>
+            <a href="#">Resize</a>
+            <a href="#">&#9998;Editing</a>
+            <a href="#">&lt;-</a>
+            <a href="#">-&gt;</a>
+            <a href="#" class="new-link">
+                <span class="new-badge">New</span>
+                <i class="fa-regular fa-image"></i>
+            </a>
+        </div>
+        <div class="center">Sample</div>
+        <div class="right">
+            <button class="trial-btn">👑 Start your trial for ₹0</button>
+            <div class="profile"><i class="fa-solid fa-user"></i></div>
+            <div class="icon-box"><i class="fa-solid fa-chart-simple"></i></div>
+            <div class="icon-box"><i class="fa-regular fa-comment"></i></div>
+            <div class="present-split">
+                <button class="present-btn">Present</button>
+                <button class="present-arrow">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+            <button class="share-btn">Share</button>
+        </div>
+    </nav>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- MENU -->
+        <div class="menu">
+            <div class="item"><i class="fa-solid fa-layer-group"></i><span>Templates</span></div>
+            <div class="item"><i class="fa-solid fa-shapes"></i><span>Elements</span></div>
+            <div class="item"><i class="fa-solid fa-font"></i><span>Text</span></div>
+            <div class="item"><i class="fa-solid fa-copyright"></i><span>Brand</span></div>
+            <div class="item"><i class="fa-solid fa-image"></i><span>Uploads</span></div>
+            <div class="item"><i class="fa-solid fa-pen"></i><span>Tools</span></div>
+            <div class="menu-divider"></div>
+            <div class="item"><i class="fa-regular fa-folder"></i><span>Projects</span></div>
+            <div class="item"><i class="fa-solid fa-border-all"></i><span>Apps</span></div>
+            <div class="menu-divider"></div>
+            <div class="item"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Magic Media</span></div>
+            <div class="item"><i class="fa-solid fa-music"></i><span>Audio</span></div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+            <div class="search-box">
+                <input type="text" placeholder="Describe your ideal design">
+                <i class="fa-solid fa-microphone"></i>
+            </div>
+            <div class="buttons">
+                <button class="generate">Generate</button>
+                <button class="search">Search</button>
+            </div>
+            <h3>Recently Used</h3>
+            <div class="gallery">
+                <img src="https://uploads.sitepoint.com/wp-content/uploads/2016/03/1458289957powerful-images3.jpg">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVBmvQ0vWIbzrOhkQyUhU-iQ2M2NYbm9lnzg&s">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRisep4P1YHqgeoiEsGRvA6j7Vuy5rGUKkIaA&s">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1fWaoLfFtT-_KF5jPJ4sehcBZYjrh-fbkXw&s">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAEUCNoEYQdD5eMQCHOyWVjFE9oRdcejwBUA&s">
+                <img src="">
+                <img src="">
+                <img src="">
+            </div>
+        </div>
+
+        <!-- WORKSPACE -->
+        <div class="workspace">
+
+            <!-- TOP TOOLBAR -->
+            <div class="shape-toolbar">
+                <button>Edit</button>
+                <div class="color-dot" style="background:red"></div>
+                <i class="fa-solid fa-bars"></i>
+                <i class="fa-solid fa-border-all"></i>
+                <span>Effects</span>
+                <span>Animate</span>
+                <span>Position</span>
+                <i class="fa-solid fa-paint-roller"></i>
+            </div>
+
+            <!-- CANVAS -->
+            <div class="canvas">
+                <div class="shape-circle"></div>
+                <div class="square"></div>
+                <div class="triangle"></div>
+                <div class="pentagon"></div>
+                <div class="plus"></div>
+                <div class="parallelogram"></div>
+                <div class="arrow"></div>
+                <div class="heart-wrapper selected">
+                    <div class="heart-actions">
+                        <i class="fa-solid fa-rotate-right"></i>
+                        <i class="fa-solid fa-lock"></i>
+                        <i class="fa-regular fa-copy"></i>
+                        <i class="fa-solid fa-trash"></i>
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                    <div class="heart"></div>
+                    <div class="handle tl"></div>
+                    <div class="handle tm"></div>
+                    <div class="handle tr"></div>
+                    <div class="handle ml"></div>
+                    <div class="handle mr"></div>
+                    <div class="handle bl"></div>
+                    <div class="handle bm"></div>
+                    <div class="handle br"></div>
+                    <div class="rotate-handle">
+                        <i class="fa-solid fa-rotate"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOTTOM BAR -->
+    <div class="bottom-bar">
+        <div class="bottom-left">
+            <span><i class="fa-regular fa-pen-to-square"></i> Notes</span>
+            <span><i class="fa-regular fa-clock"></i> Timer</span>
+        </div>
+        <div class="bottom-center">
+            <div class="pages-strip">
+                <div class="thumb-shapes">
+                    <span style="background:#b6ef63"></span>
+                    <span style="background:#efd65c"></span>
+                    <span style="background:#2100c0"></span>
+                    <span style="background:#7c3aed"></span>
+                    <span style="background:#c06bdd"></span>
+                    <span style="background:#8b5cf6"></span>
+                    <span style="background:red"></span>
+                    <span style="background:#ff7a1a"></span>
+                </div>
+            </div>
+            <button class="add-page">+</button>
+            <button class="page-dropdown"><i class="fa-solid fa-chevron-down"></i></button>
+        </div>
+        <div class="bottom-right">
+            <input type="range" class="zoom-slider" min="10" max="200" value="53">
+            <span class="zoom-percent">53%</span>
+            <button class="bottom-icon-btn active-btn">
+                <i class="fa-regular fa-file"></i> Pages
+            </button>
+            <span class="page-count">1 / 1</span>
+            <button class="bottom-icon-btn"><i class="fa-solid fa-border-all"></i></button>
+            <button class="bottom-icon-btn"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></button>
+            <button class="bottom-icon-btn"><i class="fa-solid fa-tv"></i></button>
+        </div>
+    </div>
+
+</body>
+</html>
